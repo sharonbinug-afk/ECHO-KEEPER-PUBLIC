@@ -2,7 +2,7 @@
 ### A Resonance-Based 2D Platform Adventure
 
 **Status:** Completed  
-**Web Release:** COMING SOON  
+Web Release: [Live Now](https://echo-keeper.pages.dev/)  
 **Creator:** Sharon Binu  
 
 > "The void is not empty; it is waiting for your resonance."
@@ -10,7 +10,9 @@
 ---
 
 ### Play Online
-*The public web deployment is currently in progress. The playable website link will be posted here once deployment testing is complete.*
+[PLAY ECHO KEEPER NOW](https://echo-keeper.pages.dev/)
+
+Play the full game online. No installation required.
 
 ---
 
